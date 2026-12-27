@@ -1,0 +1,13 @@
+MONSTER AI - PROTÓTIPO 0.1
+
+1. Hospede os arquivos desta pasta juntos em um serviço HTTPS (ex.: GitHub Pages).
+2. Copie a URL pública terminada em /manifest.json (NÃO o link do repositório).
+3. No Owlbear Rodeo, adicione a URL em Extensions > Add Extension e ative na sala.
+4. Abra uma cena com tokens na camada CHARACTER.
+5. Abra Monster AI; marque quais tokens são jogadores (alvos) e quais são monstros.
+6. Mantenha o painel aberto para que a perseguição continue.
+
+LIMITAÇÕES: protótipo não testado dentro do Owlbear; sem desvio de paredes, turnos, ataques ou vida. Distâncias e velocidade estão em pixels do mapa. Não abra o painel em dois dispositivos ao mesmo tempo para evitar movimentos duplicados. Use uma cena de testes.
+
+Código usa o SDK Owlbear Rodeo via esm.sh e APIs scene.items / scene.metadata.
+Documentação: https://docs.owlbear.rodeo/extensions/

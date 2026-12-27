@@ -1,0 +1,15 @@
+{
+  "name": "Monster AI",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "author": "Projeto pessoal",
+  "description": "Controle individual de perseguicao automatica de monstros.",
+  "icon": "icon.svg",
+  "action": {
+    "title": "Monster AI",
+    "icon": "icon.svg",
+    "popover": "index.html",
+    "height": 650,
+    "width": 370
+  }
+}
